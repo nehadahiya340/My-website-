@@ -36,7 +36,13 @@ My-website-/
 | POST | /api/contact | Saves contact form message (name, email, message) |
 
 ## How to Run Locally
-1. Install [Node.js](https://nodejs.org/).
+1. Install Node.js from https://nodejs.org/
 2. Clone the repo:
-   ```
-   git c
+   `git clone https://github.com/nehadahiya340/My-website-.git`
+3. Go to the backend folder: `cd My-website-/backend`
+4. Install dependencies: `npm install`
+5. Start the server: `npm start`
+6. Open http://localhost:3000 in your browser.
+
+## Author
+Neha Dahiya - BBA, Geeta University, Panipat
